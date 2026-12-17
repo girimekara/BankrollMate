@@ -4,7 +4,13 @@ struct ContentView: View {
     @EnvironmentObject private var languageSettings: LanguageSettings
     // Kept outside the language-identity rebuild below so switching
     // language stays on the current tab.
-    @State private var selectedTab = 0
+    // Screenshot mode (CI only): launching with
+    // `-screenshotTab <n>` preselects tab n so Codemagic can
+    // capture each tab. Launch arguments land in the
+    // NSArgumentDomain, so UserDefaults reads them back.
+    // Without the argument this is 0, exactly as before.
+    @State private var selectedTab =
+        UserDefaults.standard.integer(forKey: "screenshotTab")
 
     var body: some View {
         TabView(selection: $selectedTab) {
