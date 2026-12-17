@@ -1,0 +1,16 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BankrollMate: Poker Bankroll"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
